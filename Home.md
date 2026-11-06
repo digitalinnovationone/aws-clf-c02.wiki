@@ -2,6 +2,8 @@
 
 Esta Wiki é um recurso colaborativo para o estudo e preparação para o exame AWS Certified Cloud Practitioner (CLF-C02). Encorajamos a troca de informações e experiências entre especialistas e entusiastas da AWS.
 
+**Atualização:** em novembro de 2026, as 16 páginas foram revisadas com a versão mais recente do [guia oficial do exame](https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html), junto com os Cursos da DIO que elas acompanham.
+
 ## Introdução
 
 Agradecemos o seu interesse em contribuir com esta Wiki. Por ser uma ferramenta de colaboração, todas as contribuições são valiosas e ajudam a comunidade a crescer.
